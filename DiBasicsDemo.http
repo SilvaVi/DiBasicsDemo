@@ -1,0 +1,6 @@
+@DiBasicsDemo_HostAddress = http://localhost:5175
+
+GET {{DiBasicsDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
